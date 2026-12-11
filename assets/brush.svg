@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 100">
+<defs>
+ <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#ffe7a4"/><stop offset=".65" stop-color="#e9ae61"/><stop offset="1" stop-color="#bb733c"/></linearGradient>
+ <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#d5e3d9"/><stop offset=".22" stop-color="#fff7df"/><stop offset=".48" stop-color="#aabcb2"/><stop offset=".86" stop-color="#71877d"/><stop offset="1" stop-color="#526b62"/></linearGradient>
+ <linearGradient id="hair" x2="0" y2="1"><stop stop-color="#74382a"/><stop offset=".5" stop-color="#ae6239"/><stop offset="1" stop-color="#6f3929"/></linearGradient>
+</defs>
+<g stroke="#202d26" stroke-width="3.5" stroke-linejoin="round">
+ <path fill="url(#wood)" d="M85 27c18 1 26 11 39 12 18 1 34-4 47-4 20 0 20 23 2 27-17 4-36-4-52-2-14 1-24 9-39 8z"/>
+ <path fill="none" stroke="#a36e41" stroke-width="1.3" d="M101 44c20 6 39 2 57-1m-49 12c19-4 34 3 49 2m-31-6 27 1"/>
+ <ellipse cx="173" cy="48" rx="4.8" ry="3.8" fill="#854d32" stroke-width="1.5"/>
+ <path fill="url(#hair)" d="M68 19 17 13Q6 14 6 24l3 56q0 8 9 7l52-8z"/>
+ <path fill="#e88957" stroke="none" d="m8 22 18 2-2 12 6 6-5 14 3 12-8 5-1 12-6 1-3-9z"/>
+ <path fill="none" stroke="#e6a46c" stroke-width="1.2" opacity=".66" d="m22 22 41 5m-39 4 33 5M16 40l24 3M19 54l40 1M18 64l31-2m-34 14 46-8"/>
+ <path fill="url(#steel)" d="M59 19q17-3 35 7l1 46q-18 10-36 8z"/>
+ <path fill="none" stroke="#f6f4d4" stroke-width="1.5" opacity=".8" d="M65 23v52m24-45 1 38"/>
+ <circle fill="#53695d" stroke-width="1" cx="65" cy="36" r="2.2"/><circle fill="#53695d" stroke-width="1" cx="66" cy="66" r="2.2"/>
+</g>
+<g transform="translate(74 51) rotate(-90)"><rect x="-16" y="-5" width="32" height="12" rx="2" fill="#813e34"/><text x="0" y="3.7" fill="#fff2c9" text-anchor="middle" font-size="8" font-weight="900" font-family="Arial,sans-serif">PURDY</text></g>
+<g fill="#fff8e6" stroke="#252e27" stroke-width="2"><ellipse cx="105" cy="29" rx="8" ry="11"/><ellipse cx="117" cy="32" rx="7" ry="10"/></g>
+<g fill="#212e26"><ellipse cx="108" cy="30" rx="2.8" ry="4.4"/><ellipse cx="120" cy="33" rx="2.6" ry="4"/></g>
+<path d="M101 52q5 7 11 1" fill="none" stroke="#663a29" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 226">
+<defs>
+ <linearGradient id="body" x2="1" y2="0">
+  <stop stop-color="#036090"/><stop offset=".18" stop-color="#0f73ad"/>
+  <stop offset=".38" stop-color="#2383bc"/><stop offset=".72" stop-color="#1782bc"/>
+  <stop offset="1" stop-color="#036090"/>
+ </linearGradient>
+ <linearGradient id="glass" x2="0" y2="1">
+  <stop stop-color="#93aab5"/><stop offset=".55" stop-color="#4a657a"/><stop offset="1" stop-color="#263c50"/>
+ </linearGradient>
+ <linearGradient id="trim" x2="0" y2="1">
+  <stop stop-color="#606568"/><stop offset="1" stop-color="#40464e"/>
+ </linearGradient>
+</defs>
+<!-- Keep the open cargo seam and the bumper in the same places as the obstacle. -->
+<path d="M12-4H100V116Q104 131 103 154l-3 46q-1 18-17 22H30q-17-2-19-20l-4-49q-1-23 5-39z"
+ fill="url(#body)" stroke="#18374d" stroke-width="3"/>
+<path d="M14 0h7v117q-6 18-7 43l-4-14q0-20 4-32z" fill="#00639d"/>
+<path d="M92 0h6v114q6 20 2 48l-7-16z" fill="#0f73ad"/>
+<path d="M21 0v108q0 6-3 13m73-121v108q0 6 3 13" fill="none" stroke="#62a9d2" stroke-width="1.35" opacity=".72"/>
+<path d="M24 1v100m64-100v100M16 114q40-6 80 0" stroke="#075782" stroke-width="1.35" fill="none"/>
+<path d="M12 83h5v25h-7q-6-3-6-12 0-12 8-13zm88 0h-5v25h7q6-3 6-12 0-12-8-13z"
+ fill="#373d45" stroke="#203544" stroke-width="2"/>
+<path d="M7 93v7m98-7v7" stroke="#7d858d" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M19 130q37-12 74 0l-7 30q-30-6-61 0z" fill="url(#glass)" stroke="#213a4c" stroke-width="2.6"/>
+<path d="M24 133q11-4 26-5l-20 28-5 1zm37-5 12 1-22 27-10 1z" fill="#d4e1e3" opacity=".46"/>
+<path d="M30 156l15-5m23 0 14 5" stroke="#233949" stroke-width="2" stroke-linecap="round"/>
+<path d="M17 175q39-11 78 0m-57-4-9 18m44-18 10 18" fill="none" stroke="#036090" stroke-width="1.5"/>
+<path d="M22 169q34-8 68 0" fill="none" stroke="#62a9d2" stroke-width="1.5" opacity=".62"/>
+<path d="M13 204q43-10 86 0l-5 12q-2 4-9 5H28q-8-1-11-5z" fill="url(#trim)" stroke="#263a45" stroke-width="2"/>
+<path d="M21 194h70l-4 20H27z" fill="#293a47" stroke="#223746" stroke-width="2"/>
+<path d="M33 199h46m-43 4h40m-37 5h34" stroke="#7e8a91" stroke-width="1.4"/>
+<ellipse cx="56" cy="194" rx="6.3" ry="2.7" fill="#256287" stroke="#cfe2e9" stroke-width=".8"/>
+<path d="M13 186q13 0 23 6l-7 9H16zm86 0q-13 0-23 6l7 9h13z" fill="#e2e6e4" stroke="#294c62" stroke-width="2"/>
+<path d="M17 190l12 3m66-3-12 3" fill="none" stroke="#b3c8d0" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M26 217q30 2 60 0" fill="none" stroke="#9da2a4" stroke-width="1.1"/>
+</svg>
